@@ -1,1 +1,8 @@
-["Shinegard"]
+[
+  {
+    "name": "Shinegard",
+    "path": "Shinegard",
+    "desc": "",
+    "img": "logoshingard.png",
+  }
+]
